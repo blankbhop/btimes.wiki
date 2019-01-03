@@ -1,3 +1,1 @@
-## Installation
-
-The steps to install the timer.
+Download the timer off of this github, and then drag and drop it into a dedicated server, or a lan server.
