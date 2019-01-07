@@ -2,7 +2,8 @@ Import database.sql into a mysql server, and then import whichever zone dump cor
 
 Make a new entry to **sourcemod/configs/databases.cfg** containing -
 
-`	"timer"
+```
+	"timer"
 	{
 		"driver"		"default"
 		"host"			"hostnamehere"
@@ -11,4 +12,4 @@ Make a new entry to **sourcemod/configs/databases.cfg** containing -
 		"pass"			"passwordhere"
 		"port"		   	"porthere"
 	}
-`
+```
