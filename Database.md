@@ -2,13 +2,12 @@ Import database.sql into a mysql server, and then import whichever zone dump cor
 
 Make a new entry to **sourcemod/configs/databases.cfg** containing -
 
-`	"timer"
-	{
-		"driver"		"default"
-		"host"			"hostnamehere"
-		"database"		"dbnamehere"
-		"user"			"usernamehere"
-		"pass"			"passwordhere"
-		//"timeout"		"0"
-		"port"		   	"porthere"
-	}`
+`	"timer"`
+`	{`
+`		"driver"		"default"`
+`		"host"			"hostnamehere"`
+`		"database"		"dbnamehere"`
+`		"user"			"usernamehere"`
+`		"pass"			"passwordhere"`
+`		"port"		   	"porthere"`
+`	}`
